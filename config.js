@@ -1,0 +1,3 @@
+// config.js
+export const supabaseUrl = 'https://koydpdlmtmovtcqaqzhr.supabase.co';
+export const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtveWRwZGxtdG1vdnRjcWFxemhyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjM4MTgwNDAsImV4cCI6MjA3OTM5NDA0MH0.vzLYB73hyUKXYVz2UDb354e3g3u94Shgg8QNhr2e2Ns';
